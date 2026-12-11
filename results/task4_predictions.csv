@@ -1,0 +1,451 @@
+technique,tweet_idx,true_label,pred_label,correct,raw_output,error,total_tokens,latency_s,tweet
+Zero-shot,0,negative,negative,True,Negative,,76,1.769,@united gate C 24 IAD. U released passengers to board w/others deplaning .50 peopleOn bridge while next flight  board http://t.co/HfoF33iyhi
+Zero-shot,1,negative,negative,True,Negative,,66,1.638,@USAirways 1729 connecting in charlotte to houston. Mechanical issue determined while q'd to take off. And we checked our bags.
+Zero-shot,2,negative,negative,True,Negative,,61,2.016,@united installed and working are not the same. Kicked me out after an hour and wouldn't let me back in. Four wasted hours.
+Zero-shot,3,negative,negative,True,Negative,,67,1.693,"@USAirways now I am on flight to FLL, and told to take a train back to PBI to get my car. There are no trains to PBI!"
+Zero-shot,4,negative,negative,True,Negative,,62,1.565,@USAirways ...Loosing a lot of business by using Barclays. I cant believe that you cant apply for a card if you live in Iowa.
+Zero-shot,5,negative,negative,True,Negative,,52,1.694,@united be patient while I let this string of tweets go out showing people you are bad at your business
+Zero-shot,6,negative,negative,True,Negative,,58,1.625,@SouthwestAir why are the ticketing lines in Las Vegas so unorganized??  Mass craziness. Half of the ticketing stations unmanned.
+Zero-shot,7,negative,negative,True,Negative,,51,1.816,@USAirways not impressed with your customer service. everyone has been unhelpful and incredibly rude.
+Zero-shot,8,negative,negative,True,Negative,,48,1.872,@AmericanAir 3 months of straight travel ahead. Time to find new airline.
+Zero-shot,9,negative,negative,True,Negative,,62,1.757,"@united to top it all off, your flight attendants talked loudly throug the flight, even when the lights were dimmed. Resulting in no sleep"
+Zero-shot,10,neutral,positive,False,Positive,,64,1.455,JetBlue reading the NYTimes. “@JetBlue: Our fleet's on fleek. http://t.co/lvIrTDtqly”
+Zero-shot,11,neutral,neutral,True,Neutral,,60,1.532,@USAirways just realized my @AmericanAir advantage number wasn't used for my flight.  How do I get my ff miles?
+Zero-shot,12,neutral,neutral,True,Neutral,,59,1.901,@united I submitted a status match last week and have not heard back. Im a delta customer looking to switch to United. Please assist.
+Zero-shot,13,neutral,positive,False,Positive,,78,1.846,@SouthwestAir flt 3260 out of mht. Have fun with my kids and grandkids 10 of them!!  Jack says hi! http://t.co/BHOOiyT6ZQ
+Zero-shot,14,neutral,negative,False,Negative,,69,1.896,@united 4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.
+Zero-shot,15,neutral,positive,False,Positive,,39,1.528,@JetBlue going to San Juan!
+Zero-shot,16,neutral,neutral,True,Neutral,,71,1.518,@VirginAmerica @AmericanAir can u help with flights to get a 2y old battling cancer who needs treatment in 🇺🇸 @FreyaBevan_Fund 💗 🎀 💗
+Zero-shot,17,neutral,positive,False,Positive,,46,1.467,@SouthwestAir Tell me the secrets to flying high #RedCarpet
+Zero-shot,18,neutral,positive,False,Positive,,57,1.755,"@JetBlue my mom always said to never settle. If your chips ain't blue, you just won't do."
+Zero-shot,19,neutral,invalid,False,,"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 12.854278544s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '12s'}]}}",0,1.173,@JetBlue Airways Adds New Charter #Flight to Cuba - #Travel Wires (blog) http://t.co/Swb1gR57Cc
+Zero-shot,20,positive,invalid,False,,"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 3.038149463s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '3s'}]}}",0,1.178,@JetBlue you don't remember our date Monday night back to NYC? #heartbroken
+Zero-shot,21,positive,positive,True,Positive,,48,1.518,@USAirways thank you finally got our bag. Customer services reps were wonderful.
+Zero-shot,22,positive,positive,True,Positive,,62,1.509,"@VirginAmerica another perfect flight.   How come on your planes,  the sun visors can stay down?  Other carriers make you raise them?"
+Zero-shot,23,positive,negative,False,Negative,,62,1.577,"@AmericanAir thanks for forcing me to check -in my carry - on luggage. That is exactly why I spent extra money on ""travel size"" toiletries"
+Zero-shot,24,positive,positive,True,Positive,,69,1.565,@USAirways Another great flight #FunFlightAttendants. Thanks for showing my dad wonderful customer service. #flt635 #LAX #PHX #SundayFunday
+Zero-shot,25,positive,neutral,False,Neutral,,48,1.778,@SouthwestAir thanks do yall expect to be operational tomorrow out of Nashville?
+Zero-shot,26,positive,positive,True,Positive,,48,1.445,@SouthwestAir Great trip on 2672 yesterday - outstanding flight attendants
+Zero-shot,27,positive,positive,True,Positive,,58,1.726,@AmericanAir Awesome customer service on #390 from rdu. They snuck my wife a warm cookie. Thx!
+Zero-shot,28,positive,neutral,False,Neutral,,51,1.603,@USAirways we are boarding now but have yet to depart.  Thanks for the response.
+Zero-shot,29,positive,positive,True,Positive,,55,1.503,"@JetBlue Thanks for offering this service, guys! http://t.co/xDjzkC34GB"
+One-shot,0,negative,negative,True,negative,,98,1.505,@united gate C 24 IAD. U released passengers to board w/others deplaning .50 peopleOn bridge while next flight  board http://t.co/HfoF33iyhi
+One-shot,1,negative,negative,True,Negative,,88,2.1,@USAirways 1729 connecting in charlotte to houston. Mechanical issue determined while q'd to take off. And we checked our bags.
+One-shot,2,negative,negative,True,negative,,83,1.958,@united installed and working are not the same. Kicked me out after an hour and wouldn't let me back in. Four wasted hours.
+One-shot,3,negative,negative,True,negative,,89,1.829,"@USAirways now I am on flight to FLL, and told to take a train back to PBI to get my car. There are no trains to PBI!"
+One-shot,4,negative,negative,True,negative,,84,1.804,@USAirways ...Loosing a lot of business by using Barclays. I cant believe that you cant apply for a card if you live in Iowa.
+One-shot,5,negative,negative,True,negative,,74,2.048,@united be patient while I let this string of tweets go out showing people you are bad at your business
+One-shot,6,negative,negative,True,negative,,80,1.708,@SouthwestAir why are the ticketing lines in Las Vegas so unorganized??  Mass craziness. Half of the ticketing stations unmanned.
+One-shot,7,negative,negative,True,negative,,73,1.626,@USAirways not impressed with your customer service. everyone has been unhelpful and incredibly rude.
+One-shot,8,negative,invalid,False,,"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 13.25531636s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '13s'}]}}",0,1.27,@AmericanAir 3 months of straight travel ahead. Time to find new airline.
+One-shot,9,negative,negative,True,negative,,84,1.799,"@united to top it all off, your flight attendants talked loudly throug the flight, even when the lights were dimmed. Resulting in no sleep"
+One-shot,10,neutral,invalid,False,,"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1.159125315s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '1s'}]}}",0,1.263,JetBlue reading the NYTimes. “@JetBlue: Our fleet's on fleek. http://t.co/lvIrTDtqly”
+One-shot,11,neutral,neutral,True,neutral,,82,1.503,@USAirways just realized my @AmericanAir advantage number wasn't used for my flight.  How do I get my ff miles?
+One-shot,12,neutral,neutral,True,Neutral,,81,1.836,@united I submitted a status match last week and have not heard back. Im a delta customer looking to switch to United. Please assist.
+One-shot,13,neutral,positive,False,positive,,100,1.468,@SouthwestAir flt 3260 out of mht. Have fun with my kids and grandkids 10 of them!!  Jack says hi! http://t.co/BHOOiyT6ZQ
+One-shot,14,neutral,negative,False,negative,,91,1.927,@united 4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.
+One-shot,15,neutral,positive,False,positive,,61,1.503,@JetBlue going to San Juan!
+One-shot,16,neutral,neutral,True,neutral,,93,1.495,@VirginAmerica @AmericanAir can u help with flights to get a 2y old battling cancer who needs treatment in 🇺🇸 @FreyaBevan_Fund 💗 🎀 💗
+One-shot,17,neutral,positive,False,Positive,,68,1.651,@SouthwestAir Tell me the secrets to flying high #RedCarpet
+One-shot,18,neutral,positive,False,positive,,79,1.625,"@JetBlue my mom always said to never settle. If your chips ain't blue, you just won't do."
+One-shot,19,neutral,neutral,True,neutral,,86,1.684,@JetBlue Airways Adds New Charter #Flight to Cuba - #Travel Wires (blog) http://t.co/Swb1gR57Cc
+One-shot,20,positive,negative,False,negative,,72,1.95,@JetBlue you don't remember our date Monday night back to NYC? #heartbroken
+One-shot,21,positive,positive,True,positive,,70,1.802,@USAirways thank you finally got our bag. Customer services reps were wonderful.
+One-shot,22,positive,positive,True,positive,,84,1.726,"@VirginAmerica another perfect flight.   How come on your planes,  the sun visors can stay down?  Other carriers make you raise them?"
+One-shot,23,positive,negative,False,negative,,84,1.812,"@AmericanAir thanks for forcing me to check -in my carry - on luggage. That is exactly why I spent extra money on ""travel size"" toiletries"
+One-shot,24,positive,positive,True,positive,,91,1.654,@USAirways Another great flight #FunFlightAttendants. Thanks for showing my dad wonderful customer service. #flt635 #LAX #PHX #SundayFunday
+One-shot,25,positive,neutral,False,neutral,,70,2.156,@SouthwestAir thanks do yall expect to be operational tomorrow out of Nashville?
+One-shot,26,positive,invalid,False,,"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 17.685796057s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '17s'}]}}",0,1.426,@SouthwestAir Great trip on 2672 yesterday - outstanding flight attendants
+One-shot,27,positive,positive,True,positive,,80,2.042,@AmericanAir Awesome customer service on #390 from rdu. They snuck my wife a warm cookie. Thx!
+One-shot,28,positive,neutral,False,Neutral,,73,1.637,@USAirways we are boarding now but have yet to depart.  Thanks for the response.
+One-shot,29,positive,positive,True,positive,,77,1.628,"@JetBlue Thanks for offering this service, guys! http://t.co/xDjzkC34GB"
+Few-shot (6),0,negative,negative,True,negative,,213,3.718,@united gate C 24 IAD. U released passengers to board w/others deplaning .50 peopleOn bridge while next flight  board http://t.co/HfoF33iyhi
+Few-shot (6),1,negative,negative,True,negative,,203,2.645,@USAirways 1729 connecting in charlotte to houston. Mechanical issue determined while q'd to take off. And we checked our bags.
+Few-shot (6),2,negative,negative,True,negative,,198,2.895,@united installed and working are not the same. Kicked me out after an hour and wouldn't let me back in. Four wasted hours.
+Few-shot (6),3,negative,negative,True,negative,,204,2.428,"@USAirways now I am on flight to FLL, and told to take a train back to PBI to get my car. There are no trains to PBI!"
+Few-shot (6),4,negative,negative,True,negative,,199,2.34,@USAirways ...Loosing a lot of business by using Barclays. I cant believe that you cant apply for a card if you live in Iowa.
+Few-shot (6),5,negative,negative,True,negative,,189,3.214,@united be patient while I let this string of tweets go out showing people you are bad at your business
+Few-shot (6),6,negative,negative,True,negative,,195,2.925,@SouthwestAir why are the ticketing lines in Las Vegas so unorganized??  Mass craziness. Half of the ticketing stations unmanned.
+Few-shot (6),7,negative,negative,True,negative,,188,3.427,@USAirways not impressed with your customer service. everyone has been unhelpful and incredibly rude.
+Few-shot (6),8,negative,negative,True,negative,,185,2.639,@AmericanAir 3 months of straight travel ahead. Time to find new airline.
+Few-shot (6),9,negative,negative,True,negative,,199,2.651,"@united to top it all off, your flight attendants talked loudly throug the flight, even when the lights were dimmed. Resulting in no sleep"
+Few-shot (6),10,neutral,positive,False,positive,,201,2.664,JetBlue reading the NYTimes. “@JetBlue: Our fleet's on fleek. http://t.co/lvIrTDtqly”
+Few-shot (6),11,neutral,neutral,True,neutral,,197,1.701,@USAirways just realized my @AmericanAir advantage number wasn't used for my flight.  How do I get my ff miles?
+Few-shot (6),12,neutral,neutral,True,neutral,,196,1.797,@united I submitted a status match last week and have not heard back. Im a delta customer looking to switch to United. Please assist.
+Few-shot (6),13,neutral,neutral,True,neutral,,215,2.742,@SouthwestAir flt 3260 out of mht. Have fun with my kids and grandkids 10 of them!!  Jack says hi! http://t.co/BHOOiyT6ZQ
+Few-shot (6),14,neutral,negative,False,negative,,206,2.66,@united 4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.
+Few-shot (6),15,neutral,positive,False,positive,,176,2.641,@JetBlue going to San Juan!
+Few-shot (6),16,neutral,neutral,True,neutral,,208,2.309,@VirginAmerica @AmericanAir can u help with flights to get a 2y old battling cancer who needs treatment in 🇺🇸 @FreyaBevan_Fund 💗 🎀 💗
+Few-shot (6),17,neutral,invalid,False,,"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 344.30478ms.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '0s'}]}}",0,1.785,@SouthwestAir Tell me the secrets to flying high #RedCarpet
+Few-shot (6),18,neutral,positive,False,positive,,194,1.94,"@JetBlue my mom always said to never settle. If your chips ain't blue, you just won't do."
+Few-shot (6),19,neutral,neutral,True,neutral,,201,1.845,@JetBlue Airways Adds New Charter #Flight to Cuba - #Travel Wires (blog) http://t.co/Swb1gR57Cc
+Few-shot (6),20,positive,negative,False,negative,,187,1.94,@JetBlue you don't remember our date Monday night back to NYC? #heartbroken
+Few-shot (6),21,positive,positive,True,positive,,185,1.971,@USAirways thank you finally got our bag. Customer services reps were wonderful.
+Few-shot (6),22,positive,positive,True,positive,,199,2.073,"@VirginAmerica another perfect flight.   How come on your planes,  the sun visors can stay down?  Other carriers make you raise them?"
+Few-shot (6),23,positive,negative,False,negative,,199,2.075,"@AmericanAir thanks for forcing me to check -in my carry - on luggage. That is exactly why I spent extra money on ""travel size"" toiletries"
+Few-shot (6),24,positive,positive,True,positive,,206,2.325,@USAirways Another great flight #FunFlightAttendants. Thanks for showing my dad wonderful customer service. #flt635 #LAX #PHX #SundayFunday
+Few-shot (6),25,positive,neutral,False,neutral,,185,2.375,@SouthwestAir thanks do yall expect to be operational tomorrow out of Nashville?
+Few-shot (6),26,positive,positive,True,positive,,185,2.052,@SouthwestAir Great trip on 2672 yesterday - outstanding flight attendants
+Few-shot (6),27,positive,positive,True,positive,,195,1.885,@AmericanAir Awesome customer service on #390 from rdu. They snuck my wife a warm cookie. Thx!
+Few-shot (6),28,positive,neutral,False,neutral,,188,2.317,@USAirways we are boarding now but have yet to depart.  Thanks for the response.
+Few-shot (6),29,positive,positive,True,positive,,192,2.07,"@JetBlue Thanks for offering this service, guys! http://t.co/xDjzkC34GB"
+Role + JSON,0,negative,negative,True,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The customer is complaining about a chaotic and unsafe boarding process at the gate.""
+}",,146,2.222,@united gate C 24 IAD. U released passengers to board w/others deplaning .50 peopleOn bridge while next flight  board http://t.co/HfoF33iyhi
+Role + JSON,1,negative,negative,True,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The customer is experiencing a travel disruption due to a mechanical issue after checking their bags.""
+}",,138,2.593,@USAirways 1729 connecting in charlotte to houston. Mechanical issue determined while q'd to take off. And we checked our bags.
+Role + JSON,2,negative,negative,True,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The customer is complaining about the internet service failing and wasting their time.""
+}",,130,1.897,@united installed and working are not the same. Kicked me out after an hour and wouldn't let me back in. Four wasted hours.
+Role + JSON,3,negative,negative,True,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The customer is expressing frustration and annoyance regarding impractical travel instructions and lack of transportation.""
+}",,138,2.138,"@USAirways now I am on flight to FLL, and told to take a train back to PBI to get my car. There are no trains to PBI!"
+Role + JSON,4,negative,negative,True,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The customer is complaining about losing business opportunities and being unable to apply for a credit card in Iowa.""
+}",,137,1.948,@USAirways ...Loosing a lot of business by using Barclays. I cant believe that you cant apply for a card if you live in Iowa.
+Role + JSON,5,negative,negative,True,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The user is expressing frustration and explicitly stating that the airline is bad at business.""
+}",,123,2.792,@united be patient while I let this string of tweets go out showing people you are bad at your business
+Role + JSON,6,negative,negative,True,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The customer is complaining about unorganized ticketing lines and inadequate staffing.""
+}",,126,2.59,@SouthwestAir why are the ticketing lines in Las Vegas so unorganized??  Mass craziness. Half of the ticketing stations unmanned.
+Role + JSON,7,negative,negative,True,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The customer expresses dissatisfaction with unhelpful and rude customer service.""
+}",,118,1.964,@USAirways not impressed with your customer service. everyone has been unhelpful and incredibly rude.
+Role + JSON,8,negative,negative,True,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The customer is expressing dissatisfaction and threatening to switch to a competitor.""
+}",,116,1.991,@AmericanAir 3 months of straight travel ahead. Time to find new airline.
+Role + JSON,9,negative,negative,True,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The customer is complaining about noisy flight attendants disrupting their sleep.""
+}",,129,2.448,"@united to top it all off, your flight attendants talked loudly throug the flight, even when the lights were dimmed. Resulting in no sleep"
+Role + JSON,10,neutral,neutral,True,"{
+  ""sentiment"": ""neutral"",
+  ""reason"": ""The tweet shares a neutral observation linking the airline's slang usage to a news article.""
+}",,137,2.17,JetBlue reading the NYTimes. “@JetBlue: Our fleet's on fleek. http://t.co/lvIrTDtqly”
+Role + JSON,11,neutral,neutral,True,"{
+  ""sentiment"": ""neutral"",
+  ""reason"": ""The user is asking a factual question about how to claim frequent flyer miles.""
+}",,130,1.914,@USAirways just realized my @AmericanAir advantage number wasn't used for my flight.  How do I get my ff miles?
+Role + JSON,12,neutral,neutral,True,"{
+  ""sentiment"": ""neutral"",
+  ""reason"": ""The customer is asking for assistance regarding a pending status match request without expressing strong emotion or sarcasm.""
+}",,133,1.906,@united I submitted a status match last week and have not heard back. Im a delta customer looking to switch to United. Please assist.
+Role + JSON,13,neutral,neutral,True,"{
+  ""sentiment"": ""neutral"",
+  ""reason"": ""The tweet is a factual update and friendly greeting regarding a family's flight without expressing a complaint or praise.""
+}",,155,1.842,@SouthwestAir flt 3260 out of mht. Have fun with my kids and grandkids 10 of them!!  Jack says hi! http://t.co/BHOOiyT6ZQ
+Role + JSON,14,neutral,negative,False,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The tweet uses sarcasm to criticize the airline for failing to honor its upgrade policy.""
+}",,140,1.899,@united 4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.
+Role + JSON,15,neutral,neutral,True,"{
+  ""sentiment"": ""neutral"",
+  ""reason"": ""The tweet is a factual statement about travel plans without expressing praise or a complaint.""
+}",,110,2.323,@JetBlue going to San Juan!
+Role + JSON,16,neutral,neutral,True,"{
+  ""sentiment"": ""neutral"",
+  ""reason"": ""The user is asking for help with flights for a sick child rather than expressing praise, a complaint, or sarcasm.""
+}",,149,2.11,@VirginAmerica @AmericanAir can u help with flights to get a 2y old battling cancer who needs treatment in 🇺🇸 @FreyaBevan_Fund 💗 🎀 💗
+Role + JSON,17,neutral,neutral,True,"{
+  ""sentiment"": ""neutral"",
+  ""reason"": ""The tweet is a playful question or reference rather than a complaint or genuine praise.""
+}",,117,1.885,@SouthwestAir Tell me the secrets to flying high #RedCarpet
+Role + JSON,18,neutral,positive,False,"{
+  ""sentiment"": ""positive"",
+  ""reason"": ""The customer uses a playful brand pun to express affection and loyalty.""
+}",,125,1.815,"@JetBlue my mom always said to never settle. If your chips ain't blue, you just won't do."
+Role + JSON,19,neutral,neutral,True,"{
+  ""sentiment"": ""neutral"",
+  ""reason"": ""The tweet shares a factual news update about new charter flights without expressing emotion.""
+}",,134,1.882,@JetBlue Airways Adds New Charter #Flight to Cuba - #Travel Wires (blog) http://t.co/Swb1gR57Cc
+Role + JSON,20,positive,negative,False,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The tweet uses sarcasm and emotional language to express disappointment regarding a missed flight or service.""
+}",,122,2.046,@JetBlue you don't remember our date Monday night back to NYC? #heartbroken
+Role + JSON,21,positive,invalid,False,,"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 6.65082941s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '6s'}]}}",0,1.225,@USAirways thank you finally got our bag. Customer services reps were wonderful.
+Role + JSON,22,positive,positive,True,"{
+  ""sentiment"": ""positive"",
+  ""reason"": ""The customer describes the flight as 'another perfect flight' despite asking a technical question.""
+}",,134,1.647,"@VirginAmerica another perfect flight.   How come on your planes,  the sun visors can stay down?  Other carriers make you raise them?"
+Role + JSON,23,positive,negative,False,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The customer is expressing sarcasm and frustration about being forced to check their carry-on luggage.""
+}",,135,1.858,"@AmericanAir thanks for forcing me to check -in my carry - on luggage. That is exactly why I spent extra money on ""travel size"" toiletries"
+Role + JSON,24,positive,positive,True,"{
+  ""sentiment"": ""positive"",
+  ""reason"": ""The customer expresses appreciation for a great flight and wonderful customer service provided to their dad.""
+}",,141,1.894,@USAirways Another great flight #FunFlightAttendants. Thanks for showing my dad wonderful customer service. #flt635 #LAX #PHX #SundayFunday
+Role + JSON,25,positive,neutral,False,"{
+  ""sentiment"": ""neutral"",
+  ""reason"": ""The customer is asking a factual question about operational status without expressing praise or a complaint.""
+}",,120,1.58,@SouthwestAir thanks do yall expect to be operational tomorrow out of Nashville?
+Role + JSON,26,positive,positive,True,"{
+  ""sentiment"": ""positive"",
+  ""reason"": ""The customer expresses gratitude for a great trip and compliments the flight attendants.""
+}",,117,1.551,@SouthwestAir Great trip on 2672 yesterday - outstanding flight attendants
+Role + JSON,27,positive,positive,True,"{
+  ""sentiment"": ""positive"",
+  ""reason"": ""The customer is expressing gratitude for the awesome customer service and the warm cookie they received.""
+}",,130,1.846,@AmericanAir Awesome customer service on #390 from rdu. They snuck my wife a warm cookie. Thx!
+Role + JSON,28,positive,negative,False,"{
+  ""sentiment"": ""negative"",
+  ""reason"": ""The tweet uses sarcasm regarding the delayed departure and the airline's response.""
+}",,121,1.532,@USAirways we are boarding now but have yet to depart.  Thanks for the response.
+Role + JSON,29,positive,positive,True,"{
+  ""sentiment"": ""positive"",
+  ""reason"": ""The customer is expressing gratitude and appreciation for the service provided.""
+}",,122,1.9,"@JetBlue Thanks for offering this service, guys! http://t.co/xDjzkC34GB"
+Chain-of-Thought,0,negative,negative,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+The tweet describes a chaotic and poorly managed boarding process at the gate. The user highlights a specific logistical failure by the airline (""U released passengers to board w/others deplaning"") and quantifies the crowding issue (""50 people On bridge while next flight board""). The inclusion of a link (likely a photo or video) to document the issue serves as evidence of the complaint. There is no praise or sarcasm, but the tone is critical and frustrated due to the disorganization and potential safety/convenience hazard.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+Because the tweet highlights a service failure and operational mistake by the airline, it clearly falls under a customer complaint. 
+
+**Step 3: End with a final line in the exact format.**
+Final Sentiment: negative",,291,2.524,@united gate C 24 IAD. U released passengers to board w/others deplaning .50 peopleOn bridge while next flight  board http://t.co/HfoF33iyhi
+Chain-of-Thought,1,negative,negative,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+*   **Emotional cues/Context:** The tweet highlights a mechanical issue discovered only after the plane was queued (""q'd"") for takeoff, causing a delay and uncertainty for a connecting flight. 
+*   **Complaints:** The customer is dealing with an unexpected mechanical failure right before departure. Furthermore, they mention, ""And we checked our bags,"" which implies added stress and frustration about being separated from their luggage while stuck on a delayed or potentially canceled itinerary. 
+*   **Praise/Sarcasm:** There is no praise. While not dripping with overt sarcasm, the tone carries clear frustration and inconvenience typical of airline travel disruptions.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+*   Because the tweet reports a mechanical breakdown, flight disruption, and the added hassle of checked luggage during the issue, it conveys clear dissatisfaction and annoyance",,294,2.391,@USAirways 1729 connecting in charlotte to houston. Mechanical issue determined while q'd to take off. And we checked our bags.
+Chain-of-Thought,2,negative,negative,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+*   **Emotional cues/Complaints:** The user is clearly frustrated and dissatisfied. The phrase ""installed and working are not the same"" highlights a broken or malfunctioning service (likely in-flight Wi-Fi or an app/system). 
+*   **Pain points:** Being kicked out after an hour, being denied reentry, and experiencing ""four wasted hours."" These elements point to a strong customer service and product failure complaint, marked by annoyance and wasted time. There is no praise or sarcasm, just direct grievance.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+*   Due to the explicit complaints about wasted time, malfunctioning services, and poor treatment (""wouldn't let me back in""), the sentiment is decidedly unfavorable toward the airline.
+
+**Step 3: Final Sentiment**
+Final Sentiment: negative",,283,2.421,@united installed and working are not the same. Kicked me out after an hour and wouldn't let me back in. Four wasted hours.
+Chain-of-Thought,3,negative,negative,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+*   **Emotional cues/Complaints:** The user is expressing frustration and annoyance. They are dealing with an inconvenient logistics failure caused by the airline (being sent to the wrong destination/airport, FLL instead of PBI) and are given an impossible/impractical solution (taking a train back to PBI when ""there are no trains to PBI!""). 
+*   **Praise/Sarcasm:** None. This is a direct, distressed customer service complaint.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+*   The tweet highlights a major operational inconvenience and poor customer guidance, resulting in strong customer dissatisfaction. Therefore, it is negative.
+
+**Step 3: End with the exact format.**
+Final Sentiment: negative",,275,2.325,"@USAirways now I am on flight to FLL, and told to take a train back to PBI to get my car. There are no trains to PBI!"
+Chain-of-Thought,4,negative,negative,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+*   **Emotional cues/Complaints:** The user is expressing frustration and annoyance (""Loosing a lot of business,"" ""I cant believe that you cant apply""). The complaint centers around a geographic restriction (unable to apply for a credit card in Iowa) and frames this as a significant business loss for the airline. There is no praise or sarcasm present.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+*   Since the tweet is a direct complaint about the airline's partner and policies, resulting in lost business and customer frustration, the sentiment is clearly unfavorable.
+
+**Step 3: Final Sentiment**
+Final Sentiment: negative",,246,2.384,@USAirways ...Loosing a lot of business by using Barclays. I cant believe that you cant apply for a card if you live in Iowa.
+Chain-of-Thought,5,negative,negative,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+* **Emotional cues/Tone:** The user is clearly frustrated, irritated, and confrontational. The phrase ""be patient while I let this string of tweets go out"" is sarcastic and menacing from a customer service perspective.
+* **Complaints:** The direct complaint is explicit at the end of the tweet: ""showing people you are bad at your business."" This indicates a strong dissatisfaction with the airline's overall service or operational competence.
+* **Praise/Sarcasm:** There is no praise. Sarcasm is present in the mocking demand for the airline to ""be patient"" as the user airs their grievances publicly.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+* Given the direct insult regarding the airline's business capabilities and the sarcastic, hostile framing of an impending Twitter rant, the sentiment is overwhelmingly unfavorable.
+
+**Step 3: Final Sentiment",,285,2.772,@united be patient while I let this string of tweets go out showing people you are bad at your business
+Chain-of-Thought,6,negative,negative,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+*   **Emotional cues/Complaints:** The user is expressing frustration and annoyance regarding the disorganization (""unorganized??"", ""Mass craziness""). They are directly complaining about understaffed operations (""Half of the ticketing stations unmanned""). There is no praise or sarcasm present; it is a direct customer service complaint.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+*   The tweet highlights a clear operational failure and expresses customer dissatisfaction, making the overall sentiment negative.
+
+**Step 3: Final Sentiment**
+Final Sentiment: negative",,221,2.0,@SouthwestAir why are the ticketing lines in Las Vegas so unorganized??  Mass craziness. Half of the ticketing stations unmanned.
+Chain-of-Thought,7,negative,negative,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+*   **Emotional cues/Complaints:** The user explicitly states they are ""not impressed,"" describes the customer service as ""unhelpful,"" and characterizes the staff as ""incredibly rude."" These are strong indicators of frustration and dissatisfaction.
+*   **Praise/Sarcasm:** There is no praise or sarcasm present in the tweet.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+*   Given the direct complaints about poor customer service and rude behavior, the overall tone of the tweet is clearly unfavorable toward the airline. Therefore, it is negative.
+
+**Step 3: Final Sentiment**
+Final Sentiment: negative",,234,2.118,@USAirways not impressed with your customer service. everyone has been unhelpful and incredibly rude.
+Chain-of-Thought,8,negative,negative,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+*   **Emotional cues/Complaints:** The user is expressing deep dissatisfaction (""Time to find new airline"") after facing a significant period of upcoming travel (""3 months of straight travel ahead""). This implies a loss of loyalty and a strong negative customer experience, likely due to poor past service or lack of confidence in the airline.
+*   **Praise:** None.
+*   **Sarcasm:** None; the statement is a direct and blunt expression of abandonment.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+*   The tweet expresses clear customer churn and dissatisfaction, which classifies it as a negative customer service interaction.
+
+**Step 3: Final Sentiment**
+Final Sentiment: negative",,245,2.114,@AmericanAir 3 months of straight travel ahead. Time to find new airline.
+Chain-of-Thought,9,negative,negative,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+*   **Emotional cues/Complaints:** The phrase ""to top it all off"" indicates frustration and that this was the final straw in a series of negative events. The user explicitly complains about the flight attendants talking loudly throughout the flight while the lights were dimmed, directly resulting in ""no sleep."" This shows annoyance and dissatisfaction with the crew's lack of consideration.
+*   **Praise/Sarcasm:** There is no praise. While the tone is exasperated, it is a direct, genuine complaint rather than sarcasm.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+*   The tweet highlights poor service, noise disturbance, and a negative physical impact (lack of sleep) caused by the airline's staff. Therefore, the overall sentiment is clearly negative.
+
+**Step 3: End with the final sentiment format.**
+Final",,290,2.45,"@united to top it all off, your flight attendants talked loudly throug the flight, even when the lights were dimmed. Resulting in no sleep"
+Chain-of-Thought,10,neutral,neutral,True,"1. **Analysis**: The tweet quotes JetBlue's own promotional phrasing (""Our fleet's on fleek"") alongside a reference to the New York Times, seemingly commenting on the airline's use of slang in a corporate context. There is no direct complaint, praise, or strong negative emotion, but rather a neutral observation or sharing of a media mention.
+2. **Sentiment Determination**: The tone is matter-of-fact and observational, lacking the enthusiasm of praise or the grievance of a complaint. Therefore, it is neutral.
+3. **Final Sentiment**: Final Sentiment: neutral",,216,2.242,JetBlue reading the NYTimes. “@JetBlue: Our fleet's on fleek. http://t.co/lvIrTDtqly”
+Chain-of-Thought,11,neutral,neutral,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+* The user states a realization: their frequent flyer number was missed on a recent flight.
+* They ask a direct question on how to resolve the issue (""How do I get my ff miles?"").
+* There are no strong negative emotions, anger, insults, or sarcasm present; it is a straightforward, informational inquiry regarding a transaction oversight.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+* Because the tweet is simply asking for customer service assistance to add missing miles without expressing anger, frustration, or praise, it falls into the neutral category. 
+
+**Step 3: Final Sentiment**
+Final Sentiment: neutral",,243,2.541,@USAirways just realized my @AmericanAir advantage number wasn't used for my flight.  How do I get my ff miles?
+Chain-of-Thought,12,neutral,neutral,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+*   The user states they submitted a status match last week and ""have not heard back,"" which indicates a minor complaint regarding response time/customer service delay.
+*   However, the tone is factual, direct, and seeking help rather than overly angry or abusive.
+*   There is an expression of intent to switch airlines (""Im a delta customer looking to switch to United""), representing a potential acquisition of a new customer.
+*   The tweet ends with a direct, polite call to action: ""Please assist.""
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+*   While there is a slight complaint about a delay in hearing back, the overall intent of the tweet is a service request to facilitate a business relationship (switching from a competitor). It lacks strong negative emotion, hostility, or sarcasm, leaning instead on a neutral inquiry with a minor",,287,2.56,@united I submitted a status match last week and have not heard back. Im a delta customer looking to switch to United. Please assist.
+Chain-of-Thought,13,neutral,negative,False,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+The tweet is directed at Southwest Airlines regarding flight 3260 out of MHT (Manchester, NH). The phrase ""Have fun with my kids and grandkids 10 of them!!"" uses exclamation points and a seemingly enthusiastic instruction (""Have fun with... 10 of them!!""), which heavily implies sarcasm. The sender is offloading a large group of family members (including 10 children and grandchildren) onto the airline staff, suggesting humor mixed with exasperation or a lighthearted warning about the chaos the family might cause. The inclusion of ""Jack says hi!"" adds a personal, teasing touch to the joke. 
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+While framed with humor and sarcasm rather than genuine anger, the underlying tone is a playful complaint or a sarcastic warning about managing a large, chaotic group of travelers. In sentiment",,306,2.523,@SouthwestAir flt 3260 out of mht. Have fun with my kids and grandkids 10 of them!!  Jack says hi! http://t.co/BHOOiyT6ZQ
+Chain-of-Thought,14,neutral,negative,False,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+*   ""4 open seats in 1st class on UA 2065"": This sets up a specific factual situation regarding empty premium seats.
+*   ""Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade"": This phrasing (""Way to..."") is a classic sarcastic trope used to point out a perceived failure or hypocrisy. The customer is complaining that United Airlines failed to upgrade eligible frequent flyers or employees despite having empty seats available. 
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+*   The tweet uses sarcasm to express frustration and dissatisfaction with the airline's upgrade procedures. Therefore, it is negative.
+
+**Step 3: Final Sentiment**
+Final Sentiment: negative",,272,2.285,@united 4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.
+Chain-of-Thought,15,neutral,positive,False,"1. **Analysis of emotional cues, complaints, praise, or sarcasm:**
+   - The tweet mentions an upcoming trip destination (""going to San Juan!"") combined with tagging the airline (""@JetBlue""). 
+   - There are no complaints, insults, or expressions of anger. 
+   - There is no overt sarcasm.
+   - The exclamation mark indicates excitement, anticipation, or a positive state of mind regarding the upcoming travel.
+
+2. **Sentiment decision:**
+   - Based on the excitement of going on a trip and the friendly mention of the airline, the sentiment is positive.
+
+3. **Final Sentiment:**
+   Final Sentiment: positive",,205,2.535,@JetBlue going to San Juan!
+Chain-of-Thought,16,neutral,neutral,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+*   **Emotional cues:** The tweet highlights a deeply emotional and critical situation—helping a 2-year-old child (""2y old"") who is battling cancer and requires medical treatment in the US. 
+*   **Tone:** Urgent, pleading, and compassionate (emphasized by the use of heart and ribbon emojis: 💗 🎀 💗).
+*   **Complaints/Praise/Sarcasm:** There is no complaint, praise, or sarcasm. It is a direct appeal for assistance for a charitable cause/medical emergency.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+*   While the context involves a serious and negative situation (a child battling cancer), the tweet itself is a neutral-to-hopeful *plea for help* directed at the airlines rather than a criticism of them. However, in",,299,2.548,@VirginAmerica @AmericanAir can u help with flights to get a 2y old battling cancer who needs treatment in 🇺🇸 @FreyaBevan_Fund 💗 🎀 💗
+Chain-of-Thought,17,neutral,positive,False,"1. **Emotional cues, complaints, praise, or sarcasm:** 
+   - The user is asking for ""secrets to flying high"" and uses the hashtag ""#RedCarpet,"" which implies a sense of luxury, VIP treatment, or a genuinely enjoyable experience. There are no complaints or sarcasm present; instead, it reads as a lighthearted, complimentary, or curious remark about the airline's service.
+
+2. **Decide if it is positive, neutral, or negative:** 
+   - Because the tweet expresses admiration or a positive association with flying (""flying high"" with a ""RedCarpet"" hashtag) rather than any frustration or neutrality, it leans toward the positive side.
+
+3. **Final Sentiment:** 
+Final Sentiment: positive",,231,2.715,@SouthwestAir Tell me the secrets to flying high #RedCarpet
+Chain-of-Thought,18,neutral,positive,False,"1. **Analysis of emotional cues, complaints, praise, or sarcasm:** 
+   - The tweet uses a playful, colloquial tone (""my mom always said to never settle"") and a clever pun/brand reference (""If your chips ain't blue, you just won't do,"" tying ""Blue"" to JetBlue and the famous blue potato chips served on their flights). 
+   - There are no complaints, negative emotions, or sarcasm. Instead, it expresses brand loyalty, affection, and amusement in a lighthearted way.
+   - This constitutes praise and affection for the airline.
+
+2. **Determine overall sentiment:** 
+   - Because the tweet expresses clear affection, brand loyalty, and playful praise without any negative elements, it is positive.
+
+3. **Final Sentiment:** 
+Final Sentiment: positive",,257,2.312,"@JetBlue my mom always said to never settle. If your chips ain't blue, you just won't do."
+Chain-of-Thought,19,neutral,neutral,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+The tweet is a news headline or promotional link sharing a factual update (""Airways Adds New Charter #Flight to Cuba""). It contains no emotional language, complaints, praise, or sarcasm. It is purely informational and objective.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+Because the tweet simply reports an objective business update/news article without expressing personal feelings, opinions, or a specific attitude, it is neutral.
+
+**Step 3: Final Sentiment**
+Final Sentiment: neutral",,217,2.009,@JetBlue Airways Adds New Charter #Flight to Cuba - #Travel Wires (blog) http://t.co/Swb1gR57Cc
+Chain-of-Thought,20,positive,negative,False,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+*   **Emotional cues & Sarcasm:** The user is using playful personification (""you don't remember our date Monday night back to NYC?"") to address the airline about a past flight or missed connection/memory, combined with the hashtag `#heartbroken`. 
+*   **Complaints/Praise:** There is no direct, angry complaint about customer service, nor is there explicit praise. However, the tone leans toward lighthearted disappointment, gentle teasing, or mild frustration disguised as heartbreak over a travel experience.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+*   While it uses the hashtag `#heartbroken`, the context is clearly humorous or playfully sarcastic rather than genuinely distressed. However, in standard sentiment analysis, expressions of missed expectations, disappointment, or heartbreak—even when joking—lean toward the **negative** or critical side of a",,278,2.55,@JetBlue you don't remember our date Monday night back to NYC? #heartbroken
+Chain-of-Thought,21,positive,positive,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+- ""thank you"" indicates gratitude and appreciation.
+- ""finally got our bag"" refers to a resolved issue, but the word ""finally"" suggests a previous wait or delay (a minor frustration), though immediately balanced by the resolution.
+- ""Customer services reps were wonderful"" is direct, explicit praise for the staff.
+- There are no signs of sarcasm, anger, or ongoing complaints. 
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+Despite the slight implication of an initial delay (""finally""), the overwhelming tone of the tweet is grateful and complimentary due to the expression of thanks and the praise given to the customer service representatives. Therefore, the overall sentiment is positive.
+
+**Step 3: Final Sentiment**
+Final Sentiment: positive",,256,2.459,@USAirways thank you finally got our bag. Customer services reps were wonderful.
+Chain-of-Thought,22,positive,positive,True,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+* The tweet begins with direct praise: ""another perfect flight,"" indicating satisfaction and a positive experience with the airline. 
+* It then asks a curious/complimentary question about a design feature (""How come on your planes, the sun visors can stay down? Other carriers make you raise them?""), which highlights a favorable comparison to competitors rather than a complaint. 
+* There are no negative emotional cues, complaints, or sarcasm present.
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+* Because the user explicitly describes the flight as ""perfect"" and compliments a feature of the airline's planes over other carriers, the overall tone is clearly favorable. Therefore, the sentiment is positive.
+
+**Step 3: Final Sentiment**
+Final Sentiment: positive",,273,2.547,"@VirginAmerica another perfect flight.   How come on your planes,  the sun visors can stay down?  Other carriers make you raise them?"
+Chain-of-Thought,23,positive,negative,False,"Step 1: Identify emotional cues, complaints, praise, or sarcasm.
+- The tweet begins with ""thanks for,"" which is typically used for praise, but in this context, it is immediately followed by a complaint about being forced to check in carry-on luggage.
+- The phrase ""That is exactly why I spent extra money on 'travel size' toiletries"" uses quotation marks around ""travel size"" and sarcastic phrasing to express frustration and annoyance that the effort and money spent on packing light were wasted. 
+- The tone is heavily sarcastic.
+
+Step 2: Decide if it is positive, neutral, or negative.
+- Despite the literal word ""thanks,"" the context clearly reveals dissatisfaction, annoyance, and sarcasm regarding the airline's policy or action. Therefore, the overall sentiment is negative.
+
+Step 3: End with a final line in the exact format:
+Final Sentiment: negative",,278,2.168,"@AmericanAir thanks for forcing me to check -in my carry - on luggage. That is exactly why I spent extra money on ""travel size"" toiletries"
+Chain-of-Thought,24,positive,positive,True,"Step 1: Identify emotional cues, complaints, praise, or sarcasm.
+- The tweet features praise (""Another great flight"", ""wonderful customer service"") and positive hashtags (""#FunFlightAttendants"", ""#SundayFunday""). 
+- There are no complaints or sarcastic markers present; the gratitude expressed toward the airline's staff is genuine.
+
+Step 2: Decide if it is positive, neutral, or negative.
+- Based on the sincere compliments and appreciation for the flight attendants and customer service, the sentiment is clearly positive.
+
+Step 3: Final Sentiment
+Final Sentiment: positive",,222,1.988,@USAirways Another great flight #FunFlightAttendants. Thanks for showing my dad wonderful customer service. #flt635 #LAX #PHX #SundayFunday
+Chain-of-Thought,25,positive,invalid,False,,"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 6.577663965s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '6s'}]}}",0,1.419,@SouthwestAir thanks do yall expect to be operational tomorrow out of Nashville?
+Chain-of-Thought,26,positive,positive,True,"Step 1: Identify emotional cues, complaints, praise, or sarcasm.
+- The tweet uses positive adjectives such as ""Great"" and ""outstanding"".
+- It specifically praises the ""flight attendants"" and the overall ""trip"".
+- There are no complaints or sarcastic remarks present.
+
+Step 2: Decide if it is positive, neutral, or negative.
+- Based on the explicit praise and appreciation expressed for the service, the sentiment is positive.
+
+Final Sentiment: positive",,178,3.008,@SouthwestAir Great trip on 2672 yesterday - outstanding flight attendants
+Chain-of-Thought,27,positive,positive,True,"1. **Emotional Cues, Complaints, Praise, or Sarcasm:** 
+   - The user uses the word ""Awesome"" to describe the customer service.
+   - Mentions a specific positive action (""They snuck my wife a warm cookie"").
+   - Expresses gratitude explicitly (""Thx!"").
+   - There are no complaints or sarcastic elements present; the tone is genuinely appreciative.
+
+2. **Determine Sentiment:** 
+   - Based on the strong praise and expressions of thanks, the sentiment of the tweet is clearly favorable toward the airline.
+
+3. **Final Sentiment:** 
+   Final Sentiment: positive",,220,2.013,@AmericanAir Awesome customer service on #390 from rdu. They snuck my wife a warm cookie. Thx!
+Chain-of-Thought,28,positive,negative,False,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+*   **""we are boarding now but have yet to depart""**: This describes a delay in the travel process. While delayed departures are a common source of frustration, here it is stated as a factual observation of the current status.
+*   **""Thanks for the response.""**: This phrase can be interpreted in two ways depending on context. In airline customer service interactions, if an airline previously replied to a customer's query, it could be genuine. However, combined with an ongoing delay and waiting on a plane, it very frequently leans toward sarcasm, indicating frustration that a response hasn't solved the underlying delay issue or acknowledging a delayed reply. 
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+*   Even if the ""Thanks"" is meant sincerely, the overall context highlights a delayed departure and waiting onboard, which points to a suboptimal",,279,2.687,@USAirways we are boarding now but have yet to depart.  Thanks for the response.
+Chain-of-Thought,29,positive,negative,False,"**Step 1: Identify emotional cues, complaints, praise, or sarcasm.**
+The tweet starts with ""Thanks for offering this service, guys!"", which on the surface expresses gratitude and appreciation for a service provided by the airline. However, without seeing the linked image/content (http://t.co/xDjzkC34GB), tweets containing ""Thanks"" combined with a link pointing to an issue or absurdity are frequently used sarcastically by passengers complaining about a poor experience, broken promise, or ridiculous policy. That said, looking strictly at the text provided, the literal phrasing is an expression of thanks/praise. In standard sentiment analysis without external context, explicit gratitude (""Thanks for offering this service"") leans positive, though airline tweets of this nature often carry sarcasm. Assuming standard literal interpretation of the text as an expression of appreciation: it contains praise. 
+
+**Step 2: Decide if it is positive, neutral, or negative.**
+Based on",,283,2.462,"@JetBlue Thanks for offering this service, guys! http://t.co/xDjzkC34GB"

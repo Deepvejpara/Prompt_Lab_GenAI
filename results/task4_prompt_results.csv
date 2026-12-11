@@ -1,0 +1,6 @@
+Technique,Accuracy (%),Macro-F1 (%),Invalid (%),Avg Tokens,Avg Latency (s)
+Zero-shot,63.33,62.68,6.67,54.9,1.631
+One-shot,60.0,61.48,10.0,73.2,1.715
+Few-shot (6),70.0,69.65,3.33,189.6,2.402
+Role + JSON,76.67,76.68,3.33,125.8,1.98
+Chain-of-Thought,66.67,66.38,3.33,248.8,2.369

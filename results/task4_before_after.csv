@@ -1,0 +1,3 @@
+Version,Accuracy (%),Macro-F1 (%)
+Zero-shot v1 (Before),63.33,62.68
+Zero-shot v2 (After),56.67,58.73

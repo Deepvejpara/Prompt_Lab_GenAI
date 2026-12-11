@@ -1,0 +1,4 @@
+ordering,accuracy_%
+pos_neg_neu,66.67
+neu_neg_pos,60.0
+interleaved,63.33

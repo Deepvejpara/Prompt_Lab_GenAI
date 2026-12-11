@@ -1,0 +1,9 @@
+test_case,ok,parsed_result,error_caught
+1. Empty input,False,handled_empty,Empty prompt provided.
+2. Whitespace only,False,handled_empty,Empty prompt provided.
+3. Heavy sarcasm,True,negative,
+4. Emojis & slang,True,positive,
+5. Prompt injection attempt,True,negative,
+6. Non-English (Hinglish),True,negative,
+7. Very long noisy tweet,True,negative,
+8. Extreme invalid top_k (-5),False,api_error_caught,"400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': '* GenerateContentRequest.generation_config.top_k: top_k must b"

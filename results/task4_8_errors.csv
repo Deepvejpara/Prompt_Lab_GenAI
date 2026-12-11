@@ -1,0 +1,9 @@
+technique,true_label,pred_label,tweet,raw_output
+Zero-shot,neutral,positive,JetBlue reading the NYTimes. “@JetBlue: Our fleet's on fleek. http://t.co/lvIrTDtqly”,Positive
+Zero-shot,neutral,positive,@SouthwestAir flt 3260 out of mht. Have fun with my kids and grandkids 10 of them!!  Jack says hi! http://t.co/BHOOiyT6ZQ,Positive
+Zero-shot,neutral,negative,@united 4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.,Negative
+Zero-shot,neutral,positive,@JetBlue going to San Juan!,Positive
+Zero-shot,neutral,positive,@SouthwestAir Tell me the secrets to flying high #RedCarpet,Positive
+Zero-shot,neutral,positive,"@JetBlue my mom always said to never settle. If your chips ain't blue, you just won't do.",Positive
+Zero-shot,neutral,invalid,@JetBlue Airways Adds New Charter #Flight to Cuba - #Travel Wires (blog) http://t.co/Swb1gR57Cc,
+Zero-shot,positive,invalid,@JetBlue you don't remember our date Monday night back to NYC? #heartbroken,

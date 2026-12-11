@@ -1,0 +1,10 @@
+prompt_id,model,ok,latency_s,total_tokens,output
+1,gemini-3.5-flash-lite,True,1.594,26,Negative
+1,gemini-3.8-flash,True,9.761,171,**Negative
+2,gemini-3.5-flash-lite,True,1.737,54,"```python
+[x**2 for x in range(1, 21) if x % 2 == 0]
+```"
+2,gemini-3.8-flash,True,10.301,171,"```python
+[x"
+3,gemini-3.5-flash-lite,True,1.793,59,"The bias-variance tradeoff balances model simplicity and complexity. High bias causes underfitting (missing patterns), while high variance causes overfitting (memorizing noise). Fi"
+3,gemini-3.8-flash,True,10.352,164,The bias-variance tradeoff balances
