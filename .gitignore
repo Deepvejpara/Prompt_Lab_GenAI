@@ -1,0 +1,23 @@
+# Secrets & Environment Variables (NEVER COMMIT .env)
+.env
+.env.*
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional large raw dataset (uncomment if you don't want to push Kaggle CSV)
+# data/Tweets.csv
